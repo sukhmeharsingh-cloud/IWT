@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusLink Portal</title>
+<style>
+:root { --clay:#D9653B; --sage:#6B9080; --sand:#FFF4E6; --ink:#3B2F2F; --r:14px; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Outfit','Trebuchet MS',sans-serif; background:var(--sand); color:var(--ink); }
+.topbar { display:flex; justify-content:space-between; align-items:center; background:#fff; padding:.9rem 1.6rem; border-bottom:3px solid var(--clay); }
+.brand { font-weight:800; color:var(--clay); font-size:1.3rem; }
+.menu a { margin-left:1.2rem; color:var(--ink); text-decoration:none; padding:.3rem .2rem; border-bottom:2px solid transparent; }
+.menu a:hover, .menu a.on { border-color:var(--sage); color:var(--sage); }
+.page { max-width:960px; margin:1.6rem auto; padding:0 1rem; display:grid; gap:1.4rem; }
+.card { background:#fff; border-radius:var(--r); padding:1.5rem; }
+.msg { padding:.8rem 1rem; border-radius:10px; margin-bottom:.7rem; }
+.msg.ok { background:#E3F0E8; color:#2f6b4f; } .msg.warn { background:#FCE4DA; color:#a8431c; }
+.tiles { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:1rem; }
+.tile { background:var(--sand); text-align:center; padding:1rem; border-radius:12px; }
+.tile b { font-size:1.8rem; display:block; color:var(--clay); }
+input, textarea { width:100%; padding:.7rem; margin:.4rem 0 1rem; border:1.5px solid #E7D3BD; border-radius:10px; font:inherit; }
+.btn { background:var(--clay); color:#fff; border:0; padding:.7rem 1.5rem; border-radius:30px; font-weight:700; cursor:pointer; }
+#fb { margin-top:1rem; }
+</style>
+</head>
+<body>
+<header class="topbar">
+<span class="brand">CampusLink</span>
+<nav class="menu"><a class="on" href="#home">Home</a><a href="#results">Results</a><a href="#help">Help Desk</a></nav>
+</header>
+<main class="page">
+<section class="card" id="home">
+<h2>Hello, Sukhmehar!</h2>
+<div class="msg ok">Your attendance report was refreshed today.</div>
+<div class="msg warn">Reminder: IWT practical file due this Friday.</div>
+<div class="tiles">
+<div class="tile"><b>6</b>Subjects</div><div class="tile"><b>92%</b>Attendance</div><div class="tile"><b>3</b>Pending tasks</div>
+</div>
+</section>
+<section class="card" id="help">
+<h2>Help Desk</h2>
+<form id="hf">
+<label for="sub">Subject</label><input id="sub" required>
+<label for="det">Describe the problem</label><textarea id="det" rows="3" required></textarea>
+<button class="btn" type="submit">Send request</button>
+</form>
+<div id="fb" class="msg ok" hidden>Thanks! Your request has been logged.</div>
+</section>
+</main>
+<script>
+document.getElementById('hf').addEventListener('submit', function (ev) { ev.preventDefault();
+document.getElementById('fb').hidden = false; this.reset();
+});
+</script>
+</body>
+</html>

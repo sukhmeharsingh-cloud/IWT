@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Admission Desk | Registration</title>
+<style>
+body { background:#FFF4E6; font-family:'DM Sans','Tahoma',sans-serif; color:#3B2F2F; padding:2rem 1rem; }
+form { max-width:520px; margin:auto; background:#fff; padding:1.8rem 2rem; border-radius:20px; box-shadow:0 8px 0 #F0CDAF; }
+h2 { color:#D9653B; text-align:center; margin-top:0; }
+.row { margin-bottom:1rem; }
+.row > label { display:block; font-weight:700; margin-bottom:.3rem; color:#6B9080; } input[type=text], input[type=password], select, textarea { width:100%; padding:.65rem;
+border:1.5px solid #E7D3BD; border-radius:10px; background:#FFFBF6; box-sizing:border-box; font:inherit; }
+.inline label { margin-right:1rem; font-weight:400; color:#3B2F2F; }
+.btns { display:flex; gap:.8rem; }
+button { flex:1; padding:.75rem; border:0; border-radius:10px; font-weight:700; cursor:pointer; }
+.go { background:#D9653B; color:#fff; } .clr { background:#EADCCB; }
+</style>
+</head>
+<body>
+<form action="#" method="post">
+<h2>Student Registration</h2>
+<div class="row"><label for="nm">Full name</label><input type="text" id="nm" name="nm" placeholder="e.g. Sukhmehar Singh"></div>
+<div class="row"><label for="pw">Password</label><input type="password" id="pw" name="pw"></div>
+<div class="row inline"><label>Gender</label>
+<label><input type="radio" name="g" value="m"> Male</label>
+<label><input type="radio" name="g" value="f"> Female</label>
+<label><input type="radio" name="g" value="o"> Other</label>
+</div>
+<div class="row inline"><label>Interests</label>
+<label><input type="checkbox" name="i" value="web"> Web</label>
+<label><input type="checkbox" name="i" value="ml"> ML</label>
+<label><input type="checkbox" name="i" value="sec"> Security</label>
+</div>
+<div class="row"><label for="br">Branch</label>
+<select id="br" name="br"><option>Computer Science</option><option>Electronics</option><option>Mechanical</option></select>
+</div>
+<div class="row"><label for="ad">Address</label><textarea id="ad" name="ad" rows="3"></textarea></div>
+<div class="btns"><button type="submit" class="go">Register</button><button type="reset" class="clr">Reset</button></div>
+</form>
+</body>
+</html>

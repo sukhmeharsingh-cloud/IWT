@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Service Cards</title>
+<style>
+html { box-sizing:border-box; }
+*, *::before, *::after { box-sizing:inherit; }
+body { margin:0; padding:2rem 1rem; font-family:'Josefin Sans','Candara',sans-serif; background:#FFF4E6; color:#3B2F2F; }
+h1 { text-align:center; color:#D9653B; margin:0 0 2rem; }
+.deck { display:flex; flex-wrap:wrap; justify-content:center; }
+.plan { width:280px; height:400px; margin:14px; padding:22px; background:#fff; border:3px solid #F0CDAF; border-radius:26px; display:flex; flex-direction:column; text-align:center; transition:border-color .25s; }
+.plan:hover { border-color:#6B9080; }
+.plan top { height:120px; margin-bottom:18px; border-radius:16px; display:grid; place-items:center; font-size:2.6rem; }
+.plan--a .plan  top { background:#F7D9A8; }
+.plan--b .plan  top { background:#CFE3D8; }
+.plan  title { margin:0 0 8px; font-size:1.35rem; }
+.plan  text { flex:1; font-size:.92rem; color:#7a6a60; }
+.plan  price { font-size:1.5rem; font-weight:700; color:#D9653B; margin-bottom:12px; }
+.plan cta { background:#3B2F2F; color:#fff; padding:11px; border-radius:30px; text-decoration:none; }
+</style>
+</head>
+<body>
+<h1>Tutoring Packages</h1>
+<div class="deck">
+<article class="plan plan--a">
+<div class="plan  top">&#128221;</div>
+<h2 class="plan  title">Web Basics</h2>
+<p class="plan text">Eight evening sessions covering HTML and CSS with weekly mini tasks.</p>
+<div class="plan  price">Rs. 1,500</div>
+<a class="plan  cta" href="#">Book now</a>
+</article>
+<article class="plan plan--b">
+<div class="plan  top">&#128187;</div>
+<h2 class="plan  title">Project Mentor</h2>
+<p class="plan text">One-to-one guidance on structuring, debugging and deploying your project.</p>
+<div class="plan  price">Rs. 2,500</div>
+<a class="plan  cta" href="#">Book now</a>
+</article>
+</div>
+</body>
+</html>

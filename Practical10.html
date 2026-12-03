@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inclusive Campus Page</title>
+<style>
+body { font-family:'Atkinson Hyperlegible','Verdana',sans-serif; font-size:1.05rem; line-height:1.7; background:#FFF4E6; color:#2B2020; margin:0; }
+.skip { position:absolute; left:-999px; background:#2B2020; color:#fff; padding:.6rem 1rem;
+}
+.skip:focus { left:0; top:0; z-index:9; }
+:focus-visible { outline:4px solid #7B4B94; outline-offset:3px; }
+header { background:#fff; padding:1rem 1.5rem; border-bottom:4px solid #D9653B; } nav ul { display:flex; gap:1.2rem; list-style:none; padding:0; margin:.6rem 0 0; } nav a { color:#8a2f0e; font-weight:700; }
+main { max-width:760px; margin:1.5rem auto; padding:0 1rem; }
+section { background:#fff; padding:1.4rem; border-radius:12px; margin-bottom:1.4rem; } img { max-width:100%; border-radius:10px; }
+label { display:block; font-weight:700; margin-top:1rem; }
+input, select, button { font:inherit; padding:.65rem; width:100%; border:2px solid #6b5a50;
+border-radius:8px; margin-top:.3rem; }
+button { background:#8a2f0e; color:#fff; border-color:#8a2f0e; font-weight:700; margin-top:1.2rem; cursor:pointer; }
+.hint { font-size:.9rem; color:#5a4a42; }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to main content</a>
+<header role="banner">
+<h1>Inclusive Campus Hub</h1>
+<nav aria-label="Main menu"><ul>
+<li><a href="#content">Home</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#feedback">Feedback</a></li>
+</ul></nav>
+</header>
+<main id="content" tabindex="-1">
+<section id="gallery" aria-labelledby="g-h">
+<h2 id="g-h">Our Green Courtyard</h2>
+<img src="img/courtyard.jpg" alt="Students resting under neem trees in the campus courtyard" width="700" height="380">
+</section>
+<section id="feedback" aria-labelledby="f-h">
+<h2 id="f-h">Share Feedback</h2>
+<form>
+<fieldset style="border:0;padding:0;margin:0">
+<legend class="hint">Fields marked (required) must be filled.</legend>
+<label for="nm">Name (required)</label>
+<input id="nm" name="nm" autocomplete="name" required aria-required="true">
+<label for="em">Email (required)</label>
+<input id="em" type="email" autocomplete="email" required aria-describedby="em-h">
+<span id="em-h" class="hint">We only reply to this address.</span>
+<label for="tp">Topic</label>
+<select id="tp"><option>Facilities</option><option>Academics</option><option>Events</option></select>
+<button type="submit">Send feedback</button>
+</fieldset>
+</form>
+</section>
+</main>
+</body>
+</html>

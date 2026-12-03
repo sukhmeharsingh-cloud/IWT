@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech Carnival | Fast Edition</title>
+<!-- Resource hints -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/cover-800.webp" imagesrcset="img/cover-480.webp 480w, img/cover-800.webp 800w" imagesizes="(max-width:600px) 100vw, 800px">
+<!-- Critical CSS inlined -->
+<style>
+body { margin:0; background:#FFF4E6; color:#3B2F2F; font-family:system-ui,'Segoe UI',sans-serif; text-align:center; }
+h1 { margin:0; padding:1.6rem; color:#D9653B; }
+img, video { max-width:100%; height:auto; border-radius:12px; }
+.thumbs { display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; padding:1.5rem; } @supports not (gap:1rem) { .thumbs > * { margin:.5rem; } }	/* older-browser fallback */
+</style>
+<!-- Non-critical CSS loaded without blocking render -->
+<link rel="stylesheet" href="Practical21.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="Practical21.css"></noscript>
+</head>
+<body>
+<h1>Tech Carnival</h1>
+<picture>
+<source type="image/avif" srcset="img/cover-480.avif 480w, img/cover-800.avif 800w" sizes="(max-width:600px) 100vw, 800px">
+<source type="image/webp" srcset="img/cover-480.webp 480w, img/cover-800.webp 800w" sizes="(max-width:600px) 100vw, 800px">
+<img src="img/cover-800.jpg" width="800" height="450" alt="Crowd at the Tech Carnival main stage" fetchpriority="high" decoding="async">
+</picture>
+<div class="thumbs">
+<img src="img/talk.webp" width="320" height="200" loading="lazy" decoding="async" alt="Speaker presenting on stage">
+<img src="img/demo.webp" width="320" height="200" loading="lazy" decoding="async" alt="Students demonstrating a robot">
+</div>
+<video controls preload="none" width="800" height="450" poster="img/video-poster.webp">
+<source src="media/recap.webm" type="video/webm">
+<source src="media/recap.mp4" type="video/mp4">
+</video>
+<script src="js/app.min.js" defer></script>
+</body>
+</html>

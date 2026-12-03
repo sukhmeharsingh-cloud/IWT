@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pseudo Toolkit</title>
+<style>
+body { max-width:680px; margin:2rem auto; padding:2rem; background:#FFF4E6; color:#3B2F2F; font-family:'Spectral','Palatino Linotype',serif; border-radius:16px; }
+h1 { color:#D9653B; }
+/* ---------- pseudo-classes	*/
+a:link { color:#7B4B94; } a:visited { color:#9a8a80; } a:hover { color:#D9653B; text-decoration:underline wavy; }
+input { width:100%; padding:.6rem; border:2px solid #E7D3BD; border-radius:8px; box-sizing:border-box; }
+input:focus { outline:0; border-color:#6B9080; background:#F2F8F5; } input:disabled { background:#eee; }
+ul.todo { list-style:none; padding:0; }
+ul.todo li { padding:.6rem .8rem; background:#fff; margin-bottom:4px; border-radius:6px; } ul.todo li:nth-child(odd) { background:#FBE9D7; }
+ul.todo li:first-child { border-left:5px solid #6B9080; } ul.todo li:last-child { border-left:5px solid #D9653B; }
+ul.todo li:not(:last-child) { border-bottom:1px solid #ecd9c4; }
+/* ---------- pseudo-elements	*/
+::selection { background:#7B4B94; color:#fff; }
+p.lead::first-letter { float:left; font-size:3.2rem; line-height:.9; padding-right:.4rem; color:#D9653B; }
+p.lead::first-line { font-variant:small-caps; }
+.tip::before { content:"\1F4A1 "; }
+.req::after { content:" *"; color:#D9653B; font-weight:700; }
+.ext::after { content:" \2197"; font-size:.8em; }
+blockquote::before { content:"\201C"; font-size:3rem; color:#6B9080; line-height:0; vertical-align:-.4em; margin-right:.2rem; }
+</style>
+</head>
+<body>
+<h1>Pseudo Toolkit</h1>
+<p class="lead">Drop caps and small-caps first lines are painted entirely by CSS pseudo-elements.
+Select any text to see a custom highlight.</p>
+<p>Hover this link: <a class="ext" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements">MDN pseudo-elements</a></p>
+<p><label class="req">Your name</label><input placeholder="Click to see :focus"></p>
+<p><input disabled placeholder="Disabled field"></p>
+<ul class="todo"><li>Read the brief</li><li>Write the code</li><li>Test on mobile</li><li>Submit the file</li></ul>
+<p class="tip">Tip: ::before and ::after never appear in the DOM tree.</p>
+<blockquote>Simplicity is the ultimate sophistication.</blockquote>
+</body>
+</html>

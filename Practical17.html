@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Motion Studio</title>
+<style>
+body { margin:0; padding:2rem 1rem; background:#FFF4E6; color:#3B2F2F; font-family:'Fredoka','Verdana',sans-serif; text-align:center; overflow-x:hidden; }
+h1 { color:#D9653B; } h2 { color:#6B9080; margin-top:2.5rem; }
+.row { display:flex; flex-wrap:wrap; gap:2.2rem; justify-content:center; align-items:center; margin-top:1.2rem; }
+/* Image: transform + transition */
+.pic { width:170px; height:120px; border-radius:18px; background:url('img/sample.jpg') center/cover #F7D9A8; transition:transform .45s ease, filter .45s ease; }
+.pic:hover { transform:scale(1.15) rotate(-4deg); filter:saturate(1.6); }
+/* Card flip-lift */
+.tile { width:150px; height:150px; background:#fff; border:3px solid #6B9080; border-radius:20px; display:grid; place-items:center; transition:transform .35s cubic-bezier(.2,1.6,.4,1), box-
+shadow .35s; }
+.tile:hover { transform:translateY(-14px) skewX(-4deg); box-shadow:0 18px 0 #CFE3D8; }
+/* Button: transition */
+.btn { padding:.9rem 2.2rem; border:3px solid #7B4B94; border-radius:40px; background:transparent; color:#7B4B94; font:inherit; font-weight:700; cursor:pointer; transition:background .3s, color .3s, letter-spacing .3s; }
+.btn:hover { background:#7B4B94; color:#fff; letter-spacing:2px; }
+/* Keyframes */
+.bob { width:70px; height:70px; background:#F4A261; border-radius:14px; animation:bob 2.2s ease-in-out infinite alternate; }
+@keyframes bob { from { transform:translateY(0) rotate(0); } to { transform:translateY(-34px) rotate(14deg); } }
+.spin { width:70px; height:70px; border:8px solid #CFE3D8; border-top-color:#D9653B; border-radius:50%; animation:spin 1s linear infinite; }
+@keyframes spin { to { transform:rotate(360deg); } }
+.beat { width:70px; height:70px; background:#7B4B94; border-radius:50%; animation:beat 1.6s infinite; }
+@keyframes beat { 0%{ box-shadow:0 0 0 0 rgba(123,75,148,.6); } 70%{ box-shadow:0 0 0 26px
+rgba(123,75,148,0); } 100%{ box-shadow:0 0 0 0 rgba(123,75,148,0); } }
+</style>
+</head>
+<body>
+<h1>Motion Studio</h1>
+<h2>Hover effects</h2>
+<div class="row"><div class="pic" role="img" aria-label="Sample photo"></div><div class="tile">Lift me</div><button class="btn">Press here</button></div>
+<h2>Looping keyframes</h2>
+<div class="row"><div class="bob"></div><div class="spin"></div><div class="beat"></div></div>
+</body>
+</html>

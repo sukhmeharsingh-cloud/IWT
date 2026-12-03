@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dept. of Computer Science | Chitkara</title>
+<style>
+:root { --clay:#D9653B; --sage:#6B9080; --cream:#FFF4E6; --ink:#3B2F2F; }
+body { margin:0; font-family:'Quicksand','Verdana',sans-serif; background:var(--cream); color:var(--ink); }
+body > header { background:var(--clay); color:#fff; padding:1.6rem 2rem; } body > header h1 { margin:0; font-size:1.7rem; }
+nav { background:var(--sage); display:flex; gap:1.5rem; padding:.8rem 2rem; } nav a { color:#fff; text-decoration:none; font-weight:700; }
+.layout { display:grid; grid-template-columns: 3fr 1fr; gap:1.5rem; padding:1.5rem 2rem; } section, aside { background:#fff; border-radius:14px; padding:1.2rem 1.5rem; }
+article { border-top:2px solid var(--cream); margin-top:1rem; padding-top:.8rem; } footer { text-align:center; padding:1rem; background:#3B2F2F; color:#f3e3d0; } @media (max-width:700px){ .layout{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+<h1>Department of Computer Science &amp; Engineering</h1>
+<p>Where curiosity compiles.</p>
+</header>
+<nav aria-label="Primary">
+<a href="#overview">Overview</a><a href="#news">News</a><a href="#labs">Labs</a>
+</nav>
+<div class="layout">
+<main>
+<section id="overview">
+<h2>Overview</h2>
+<p>We nurture builders, thinkers and tinkerers across software, data and systems.</p>
+</section>
+<section id="news">
+<h2>Campus News</h2>
+<article>
+<h3>Hack-a-Thon: Code for Good</h3>
+<p>A 24-hour build sprint on civic-tech solutions for local communities.</p>
+</article>
+<article>
+<h3>Guest Lecture on Cloud Native Design</h3>
+<p>Industry mentors discuss containers, observability and scale.</p>
+</article>
+</section>
+</main>
+<aside id="labs">
+<h3>Labs</h3>
+<p>Networks Lab<br>AI Studio<br>Web Workshop</p>
+</aside>
+</div>
+<footer><small>&copy; 2026 Dept. of CSE &mdash; Chitkara University, Punjab</small></footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chai &amp; Chapters Cafe</title>
+<style>
+body, h1, h3, p { margin:0; }
+body { font-family:'Baloo 2','Comic Sans MS',cursive,sans-serif; background:#FFF4E6; color:#3B2F2F; }
+.banner { text-align:center; padding:2rem 1rem; background:#6B9080; color:#fff; }
+.shelf { display:flex; flex-flow:row wrap; justify-content:space-evenly; align-items:stretch; gap:1.4rem; padding:2rem 1rem; max-width:1150px; margin:0 auto; }
+.dish { flex:1 1 240px; max-width:300px; display:flex; flex-direction:column; background:#fff; border-radius:22px; padding:1.2rem; }
+.dish icon { font-size:2.8rem; text-align:center; background:#FBE9D7; border-radius:16px; padding:1rem; margin-bottom:1rem; }
+.dish h3 { color:#D9653B; margin-bottom:.4rem; }
+.dish p { flex:1; font-size:.92rem; color:#7a6a60; }
+.dish foot { display:flex; justify-content:space-between; align-items:center; margin-top:1rem; padding-top:.8rem; border-top:2px dotted #E7D3BD; }
+.dish  foot b { font-size:1.2rem; }
+.dish foot button { background:#D9653B; color:#fff; border:0; padding:.5rem 1rem; border-radius:20px; cursor:pointer; }
+@media (max-width:520px){ .shelf { flex-direction:column; align-items:center; } }
+</style>
+</head>
+<body>
+<header class="banner"><h1>Chai &amp; Chapters Cafe</h1><p>Slow sips, good books, warm bites</p></header>
+<main class="shelf">
+<article class="dish"><div class="dish icon">&#9749;</div><h3>Kesar Masala Chai</h3><p>Saffron-infused tea simmered with cardamom and ginger.</p><div class="dish foot"><b>Rs. 60</b><button>Add</button></div></article>
+<article class="dish"><div class="dish icon">&#129365;</div><h3>Aloo Paratha</h3><p>Stuffed whole-wheat flatbread with butter, curd and pickle.</p><div class="dish foot"><b>Rs. 110</b><button>Add</button></div></article>
+<article class="dish"><div class="dish icon">&#127837;</div><h3>Veg Hakka Noodles</h3><p>Wok-tossed noodles with crunchy seasonal vegetables.</p><div class="dish foot"><b>Rs. 150</b><button>Add</button></div></article>
+<article class="dish"><div class="dish icon">&#127856;</div><h3>Gulab Jamun Cake</h3><p>Soft sponge layered with syrupy jamun bites and cream.</p><div class="dish foot"><b>Rs. 180</b><button>Add</button></div></article>
+</main>
+</body>
+</html>

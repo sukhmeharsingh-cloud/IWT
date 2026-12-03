@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Validated Registration</title>
+<style>
+body { background:#FFF4E6; font-family:'Karla','Verdana',sans-serif; display:grid; place-items:center; min-height:100vh; margin:0; color:#3B2F2F; }
+form { width:min(92%,460px); background:#fff; padding:1.8rem; border-radius:16px; border-left:8px solid #6B9080; }
+label { display:block; margin:.9rem 0 .25rem; font-size:.85rem; font-weight:700; text-transform:uppercase; letter-spacing:.6px; }
+input { width:100%; padding:.6rem; border:2px solid #E7D3BD; border-radius:8px; box-sizing:border-box; }
+input:valid:not(:placeholder-shown) { border-color:#6B9080; } input:invalid:not(:placeholder-shown) { border-color:#D9653B; } small { color:#8a7566; }
+button { margin-top:1.3rem; width:100%; padding:.8rem; background:#D9653B; color:#fff; border:0; border-radius:8px; font-weight:700; }
+</style>
+</head>
+<body>
+<form action="#" method="post">
+<h2>Join the Portal</h2>
+<label for="n">Name</label>
+<input id="n" type="text" required minlength="3" maxlength="35" placeholder=" ">
+<label for="m">Email</label>
+<input id="m" type="email" required placeholder=" ">
+<label for="p">Phone</label>
+<input id="p" type="tel" required pattern="[6-9][0-9]{9}" title="10 digits starting with 6-9" placeholder=" ">
+<label for="a">Age</label>
+<input id="a" type="number" min="16" max="30" required placeholder=" ">
+<label for="d">Joining date</label>
+<input id="d" type="date" min="2026-07-01" max="2026-12-31" required>
+<label for="w">Password</label>
+<input id="w" type="password" required minlength="8" placeholder=" "><small>At least 8 characters</small>
+<label for="u">Profile website (optional)</label>
+<input id="u" type="url" placeholder="https://">
+<button type="submit">Create account</button>
+</form>
+</body>
+</html>

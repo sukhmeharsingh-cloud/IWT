@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScholarSpot Portal</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body { background:#FFF4E6; font-family:'Mulish','Verdana',sans-serif; color:#3B2F2F; }
+.nav-clay { background:#D9653B; }
+.course-card { border:0; border-radius:20px; transition:transform .2s; }
+.course-card:hover { transform:translateY(-6px); }
+.btn-sage { background:#6B9080; color:#fff; } .btn-sage:hover { background:#557a68; color:#fff; }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-md navbar-dark nav-clay sticky-top">
+<div class="container">
+<a class="navbar-brand fw-bold" href="#">ScholarSpot</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nv" aria-label="Toggle menu"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nv">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+<li class="nav-item"><a class="nav-link" href="#profile">Profile</a></li>
+</ul>
+</div>
+</div>
+</nav>
+<div class="container py-5">
+<div class="d-flex justify-content-between align-items-center mb-4">
+<h1 class="h3 mb-0">Welcome, Sukhmehar</h1><span class="badge text-bg-success">Active</span>
+</div>
+<div class="row g-4 mb-5" id="courses">
+<div class="col-md-6 col-lg-4"><div class="card course-card h-100 shadow-sm"><div
+class="card-body"><h5 class="card-title">Web Technologies</h5><p class="card-text text-muted">HTML5, CSS3 and Bootstrap basics.</p><a href="#" class="btn btn-sage w-
+100">Open</a></div></div></div>
+<div class="col-md-6 col-lg-4"><div class="card course-card h-100 shadow-sm"><div class="card-body"><h5 class="card-title">Programming in C</h5><p class="card-text text-muted">Pointers, arrays and file handling.</p><a href="#" class="btn btn-sage w-100">Open</a></div></div></div>
+<div class="col-md-12 col-lg-4"><div class="card course-card h-100 shadow-sm"><div class="card-body"><h5 class="card-title">Engineering Maths</h5><p class="card-text text-muted">Matrices and differential calculus.</p><a href="#" class="btn btn-sage w-100">Open</a></div></div></div>
+</div>
+<div class="card border-0 rounded-4 shadow-sm" id="profile">
+<div class="card-header bg-white fw-bold py-3">Edit profile</div>
+<div class="card-body">
+<form class="row g-3">
+<div class="col-md-6"><label class="form-label" for="pn">Name</label><input id="pn" class="form-control" value="Sukhmehar Singh"></div>
+<div class="col-md-6"><label class="form-label" for="pe">Email</label><input id="pe" type="email" class="form-control" placeholder="you@example.com"></div>
+<div class="col-md-4"><label class="form-label" for="pg">Group</label><select id="pg" class="form-select"><option selected>G2</option><option>G1</option></select></div>
+<div class="col-12"><button class="btn btn-dark px-4" type="submit">Save</button></div>
+</form>
+</div>
+</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body></html></body></html>
